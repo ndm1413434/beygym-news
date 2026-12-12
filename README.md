@@ -19,9 +19,6 @@ GitHub Actions 每 6 小時抓一次 BEYBLADE X 官方消息，整理成 `docs/n
 repo → Settings → Secrets and variables → Actions → New repository secret：
 名稱 `ANTHROPIC_API_KEY`，值是 Anthropic API 金鑰。每則新消息只翻一次，費用很低。
 
-或改用 **Gemini（有免費額度）**：名稱 `GEMINI_API_KEY`，值是 Google AI Studio 建立的 API 金鑰。兩個都設的話用 Gemini。
-想換模型可在 Variables 分頁新增 `NEWS_MODEL`（Gemini 預設 `gemini-flash-lite-latest`，Claude 預設 `claude-haiku-5-5`）。
-
 ## 選填：YouTube 頻道 ID
 
 腳本會自己從 `@BEYBLADEOfficialYouTube` 找頻道 ID。如果 Actions 的紀錄出現「找不到 YouTube 頻道 ID」，
