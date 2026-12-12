@@ -22,7 +22,9 @@ jobs:
           python-version: "3.12"
       - name: 抓最新消息
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}         # 翻譯用（優先，有免費額度）
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 沒設定就不翻譯
+          NEWS_MODEL: ${{ vars.NEWS_MODEL }}                   # 選填：指定模型
           YT_CHANNEL_ID: ${{ vars.YT_CHANNEL_ID }}             # 選填
         run: python fetch_news.py
       - name: 有變更就提交
