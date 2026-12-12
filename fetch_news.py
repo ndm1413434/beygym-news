@@ -5,7 +5,7 @@
 來源：
   1. 官網新聞（beyblade.takaratomy.co.jp/beyblade-x/news/newsYYMMDD.html 這種網址）
   2. 官方 YouTube「BEYTUBE」頻道的 RSS
-可選：設定環境變數 ANTHROPIC_API_KEY 時，把日文標題翻成繁體中文並寫一句摘要。
+可選：設定 GEMINI_API_KEY（或 ANTHROPIC_API_KEY）時，把日文標題翻成繁體中文並寫一句摘要。
 
 只存標題、日期、分類、連結、自己寫的短摘要；不轉貼全文、不下載官方圖片。
 """
@@ -133,24 +133,47 @@ def youtube():
 
 
 # ---------- 翻譯（可選） ----------
+# GEMINI_API_KEY（Google AI Studio，有免費額度）優先；沒有的話用 ANTHROPIC_API_KEY；都沒有就不翻譯
+PROMPT = ("以下是 BEYBLADE X 官方新聞或影片的標題（多為日文）。請逐行翻成自然的繁體中文（台灣用語），"
+          "陀螺名稱保留官方英文或日文型號（例如 BX-01、3-60F）。\n"
+          "只輸出 JSON 陣列，每個元素 {\"i\":編號,\"zh\":\"中文標題\",\"sum\":\"20 字內的一句說明\"}。\n\n")
+
+
+def post_json(url, body, headers, timeout=90):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers=dict(headers, **{"content-type": "application/json"}))
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read())
+
+
+def ask_gemini(key, prompt):
+    model = os.environ.get("NEWS_MODEL") or "gemini-flash-lite-latest"
+    res = post_json("https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % model,
+                    {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json"}},
+                    {"x-goog-api-key": key})
+    return "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"])
+
+
+def ask_claude(key, prompt):
+    model = os.environ.get("NEWS_MODEL") or "claude-haiku-5-5"
+    res = post_json("https://api.anthropic.com/v1/messages",
+                    {"model": model, "max_tokens": 4000, "messages": [{"role": "user", "content": prompt}]},
+                    {"x-api-key": key, "anthropic-version": "2023-06-01"})
+    return res["content"][0]["text"]
+
+
 def translate(items):
-    key = os.environ.get("ANTHROPIC_API_KEY")
+    gkey, akey = os.environ.get("GEMINI_API_KEY"), os.environ.get("ANTHROPIC_API_KEY")
     todo = [it for it in items if "zh" not in it]
-    if not key or not todo:
+    if not (gkey or akey) or not todo:
         return
-    model = os.environ.get("NEWS_MODEL", "claude-haiku-5-5")
+    print("翻譯 %d 則（%s）" % (len(todo), "Gemini" if gkey else "Claude"))
     for i in range(0, len(todo), 20):
+        if i > 0:
+            time.sleep(6)   # 免費額度每分鐘次數有限，慢慢送
         batch = todo[i:i + 20]
         lines = "\n".join("%d\t%s" % (k, it["title"]) for k, it in enumerate(batch))
-        prompt = ("以下是 BEYBLADE X 官方新聞或影片的標題（多為日文）。請逐行翻成自然的繁體中文（台灣用語），"
-                  "陀螺名稱保留官方英文或日文型號（例如 BX-01、3-60F）。\n"
-                  "只輸出 JSON 陣列，每個元素 {\"i\":編號,\"zh\":\"中文標題\",\"sum\":\"20 字內的一句說明\"}。\n\n" + lines)
-        body = json.dumps({"model": model, "max_tokens": 4000, "messages": [{"role": "user", "content": prompt}]}).encode()
-        req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={
-            "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
         try:
-            with urllib.request.urlopen(req, timeout=90) as r:
-                text = json.loads(r.read())["content"][0]["text"]
+            text = ask_gemini(gkey, PROMPT + lines) if gkey else ask_claude(akey, PROMPT + lines)
             arr = json.loads(text[text.index("["):text.rindex("]") + 1])
             for o in arr:
                 k = int(o["i"])
