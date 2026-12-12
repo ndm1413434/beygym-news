@@ -151,7 +151,7 @@ def translate(items):
             "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
-                text = json.loads(r.read())["content"][0]["text"]
+                text = "".join(b.get("text", "") for b in json.loads(r.read())["content"] if b.get("type") == "text")   # 跳過思考等非文字區塊
             arr = json.loads(text[text.index("["):text.rindex("]") + 1])
             for o in arr:
                 k = int(o["i"])
