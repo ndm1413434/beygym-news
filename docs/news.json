@@ -1,7 +1,40 @@
 {
  "version": 1,
- "updated": "2026-12-12T15:29:26Z",
+ "updated": "2026-12-14T03:50:30Z",
  "items": [
+  {
+   "id": "yt:D4FPoULmhvY",
+   "date": "2026-12-13",
+   "source": "YouTube",
+   "title": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 in BANGKOK Day1 レギュラークラス",
+   "url": "https://www.youtube.com/watch?v=D4FPoULmhvY",
+   "cat": "大會",
+   "first": "2026-12-14T03:50Z",
+   "zh": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 曼谷站 Day1 一般組",
+   "summary": "2026 GP 總決賽曼谷站第一天的一般組賽事。"
+  },
+  {
+   "id": "yt:W0-B2mSLeK8",
+   "date": "2026-12-13",
+   "source": "YouTube",
+   "title": "【BEYBLADE X】BEYBLADE X WORLD CHAMPIONSHIP 2027 開催決定＆開催地発表",
+   "url": "https://www.youtube.com/watch?v=W0-B2mSLeK8",
+   "cat": "大會",
+   "first": "2026-12-14T03:50Z",
+   "zh": "【BEYBLADE X】BEYBLADE X 世界錦標賽 2027 確定舉辦＆公布主辦地點",
+   "summary": "宣布 2027 年世界錦標賽正式舉辦並公開主辦地點。"
+  },
+  {
+   "id": "yt:VB8neELuS6k",
+   "date": "2026-12-13",
+   "source": "YouTube",
+   "title": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 in BANGKOK Day1 オープンクラス",
+   "url": "https://www.youtube.com/watch?v=VB8neELuS6k",
+   "cat": "大會",
+   "first": "2026-12-14T03:50Z",
+   "zh": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 曼谷站 Day1 公開組",
+   "summary": "2026 GP 總決賽曼谷站第一天的公開組賽事。"
+  },
   {
    "id": "yt:XDsTl-qVT3s",
    "date": "2026-12-12",
@@ -9,9 +42,9 @@
    "title": "【BEYBLADE X】40秒でわかる！バニッシュルシファーWW",
    "url": "https://www.youtube.com/watch?v=XDsTl-qVT3s",
    "cat": "影片",
-   "first": "2026-12-12T14:58Z",
    "zh": "40秒看懂！Vanish Lucifer WW",
-   "summary": "快速介紹 Vanish Lucifer WW 的特色與重點。"
+   "summary": "快速介紹 Vanish Lucifer WW 的特色與重點。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:IqTMFvKGnlY",
@@ -20,9 +53,9 @@
    "title": "【ベイブレード開発者レビュー】バニッシュルシファーWW",
    "url": "https://www.youtube.com/watch?v=IqTMFvKGnlY",
    "cat": "影片",
-   "first": "2026-12-12T14:58Z",
    "zh": "【Beyblade 開發者評測】Vanish Lucifer WW",
-   "summary": "由開發團隊親自評測 Vanish Lucifer WW。"
+   "summary": "由開發團隊親自評測 Vanish Lucifer WW。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:F_O2Tw8GP44",
@@ -31,9 +64,9 @@
    "title": "【第144話】 暗躍するY 【BEYBLADE X】 ベイキングダム編",
    "url": "https://www.youtube.com/watch?v=F_O2Tw8GP44",
    "cat": "動畫",
-   "first": "2026-12-12T14:58Z",
    "zh": "【第144話】暗中行動的Y【BEYBLADE X】Baking Kingdom篇",
-   "summary": "Y在幕後暗中行動，劇情進入Baking Kingdom篇。"
+   "summary": "Y在幕後暗中行動，劇情進入Baking Kingdom篇。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:fJ26JvgWSvc",
@@ -42,9 +75,9 @@
    "title": "【次回予告】第144話「暗躍するY」／12月11日(金) 夜7時〜配信開始！",
    "url": "https://www.youtube.com/watch?v=fJ26JvgWSvc",
    "cat": "動畫",
-   "first": "2026-12-12T14:58Z",
    "zh": "【下集預告】第144話「暗中行動的Y」／12月11日（週五）晚上7點起串流！",
-   "summary": "預告第144話，12月11日晚上7點開始串流。"
+   "summary": "預告第144話，12月11日晚上7點開始串流。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:MWkYTZ_BRxs",
@@ -53,9 +86,9 @@
    "title": "【BEYBLADE X】「真のベイキングダム寿司を完成させるために…」／from: #beybladex 第143話",
    "url": "https://www.youtube.com/watch?v=MWkYTZ_BRxs",
    "cat": "動畫",
-   "first": "2026-12-12T14:58Z",
    "zh": "【BEYBLADE X】「為了完成真正的Baking Kingdom壽司……」／from: #beybladex 第143話",
-   "summary": "第143話精選片段，聚焦壽司製作的執著。"
+   "summary": "第143話精選片段，聚焦壽司製作的執著。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:7ZSSH-J7yl0",
@@ -64,9 +97,9 @@
    "title": "【BEYBLADE X GP FINAL 2026 in BANGKOK】大会応援アニメPV",
    "url": "https://www.youtube.com/watch?v=7ZSSH-J7yl0",
    "cat": "大會",
-   "first": "2026-12-12T14:58Z",
    "zh": "【BEYBLADE X GP FINAL 2026 in BANGKOK】大會應援動畫PV",
-   "summary": "曼谷GP FINAL 2026大會的應援動畫宣傳片。"
+   "summary": "曼谷GP FINAL 2026大會的應援動畫宣傳片。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:gpgqvt-fcHI",
@@ -75,9 +108,9 @@
    "title": "【BEYBLADE X GP FINAL 2026 in BANGKOK】 応援アニメPV",
    "url": "https://www.youtube.com/watch?v=gpgqvt-fcHI",
    "cat": "大會",
-   "first": "2026-12-12T14:58Z",
    "zh": "【BEYBLADE X GP FINAL 2026 in BANGKOK】應援動畫PV",
-   "summary": "為曼谷GP FINAL 2026打氣的應援動畫PV。"
+   "summary": "為曼谷GP FINAL 2026打氣的應援動畫PV。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:96cvwc9BO0k",
@@ -86,9 +119,9 @@
    "title": "【アニメ再現バトル】 ドランストライク vs グローリーワルキューレ【BEYBLADE X】",
    "url": "https://www.youtube.com/watch?v=96cvwc9BO0k",
    "cat": "動畫",
-   "first": "2026-12-12T14:58Z",
    "zh": "【動畫重現對戰】Dran Strike vs Glory Walkyrie【BEYBLADE X】",
-   "summary": "重現動畫中Dran Strike與Glory Walkyrie的對決。"
+   "summary": "重現動畫中Dran Strike與Glory Walkyrie的對決。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:F6RasKLXjhM",
@@ -97,9 +130,9 @@
    "title": "【第143話】 勝手な理想 【BEYBLADE X】 ベイキングダム編",
    "url": "https://www.youtube.com/watch?v=F6RasKLXjhM",
    "cat": "動畫",
-   "first": "2026-12-12T14:58Z",
    "zh": "【第143話】任意的理想【BEYBLADE X】Baking Kingdom篇",
-   "summary": "第143話，描寫各自任意堅持的理想與衝突。"
+   "summary": "第143話，描寫各自任意堅持的理想與衝突。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:VOTeOZzN2ww",
@@ -108,9 +141,9 @@
    "title": "【次回予告】第143話「勝手な理想」／12月4日(金) 夜7時〜配信開始！",
    "url": "https://www.youtube.com/watch?v=VOTeOZzN2ww",
    "cat": "動畫",
-   "first": "2026-12-12T14:58Z",
    "zh": "【下集預告】第143話「任意的理想」／12月4日（週五）晚上7點起串流！",
-   "summary": "預告第143話，12月4日晚上7點開始串流。"
+   "summary": "預告第143話，12月4日晚上7點開始串流。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:EInRwzUO2Yk",
@@ -119,9 +152,9 @@
    "title": "【BEYBLADE X】「知りたいのであるな！この王国の歴史を！」／from: #beybladex 第142話",
    "url": "https://www.youtube.com/watch?v=EInRwzUO2Yk",
    "cat": "動畫",
-   "first": "2026-12-12T14:58Z",
    "zh": "【BEYBLADE X】「你想知道嗎！這個王國的歷史！」／from: #beybladex 第142話",
-   "summary": "第142話精選片段，揭開王國歷史的一角。"
+   "summary": "第142話精選片段，揭開王國歷史的一角。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:AOfVJycFzO0",
@@ -130,9 +163,9 @@
    "title": "【BEYBLADE X】ブランドムービー「お正月も当たってハジけろ」",
    "url": "https://www.youtube.com/watch?v=AOfVJycFzO0",
    "cat": "影片",
-   "first": "2026-12-12T14:58Z",
    "zh": "【BEYBLADE X】品牌影片「新年也要中獎，爆開吧！」",
-   "summary": "新春主題品牌影片，主打新年抽獎與熱血氣氛。"
+   "summary": "新春主題品牌影片，主打新年抽獎與熱血氣氛。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "yt:jmuN63RCGqY",
@@ -174,9 +207,9 @@
    "title": "「ベイブレード」シリーズ非純正品に関するご注意",
    "url": "https://beyblade.takaratomy.co.jp/beyblade-x/news/news261013.html",
    "cat": "其他",
-   "first": "2026-12-12T14:58Z",
    "zh": "關於「Beyblade」系列非正版產品的注意事項",
-   "summary": "提醒玩家留意非官方授權的仿冒或非純正商品。"
+   "summary": "提醒玩家留意非官方授權的仿冒或非純正商品。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "web:250709",
@@ -185,9 +218,9 @@
    "title": "スマートフォンアプリ「BEYBLADE Xーベイブレードエックス」における不正行為への対処について",
    "url": "https://beyblade.takaratomy.co.jp/beyblade-x/news/news250709.html",
    "cat": "其他",
-   "first": "2026-12-12T14:58Z",
    "zh": "關於智慧型手機應用程式「BEYBLADE X－Beyblade X」不當行為的處理方式",
-   "summary": "說明應用程式中作弊等不當行為的處理方式。"
+   "summary": "說明應用程式中作弊等不當行為的處理方式。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "web:250513",
@@ -196,9 +229,9 @@
    "title": "大会・イベント参加、観戦時における暴言や誹謗中傷等の行為に関して",
    "url": "https://beyblade.takaratomy.co.jp/beyblade-x/news/news250513.html",
    "cat": "大會",
-   "first": "2026-12-12T14:58Z",
    "zh": "關於參加、觀賽大會與活動時的辱罵及誹謗中傷等行為",
-   "summary": "禁止在大會與活動中辱罵或誹謗他人。"
+   "summary": "禁止在大會與活動中辱罵或誹謗他人。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "web:250508",
@@ -207,9 +240,9 @@
    "title": "大会・イベント会場内への飲食/場所取り等の行為に関して",
    "url": "https://beyblade.takaratomy.co.jp/beyblade-x/news/news250508.html",
    "cat": "大會",
-   "first": "2026-12-12T14:58Z",
    "zh": "關於大會與活動會場內飲食、佔位等行為",
-   "summary": "規範會場內的飲食與佔位等相關行為。"
+   "summary": "規範會場內的飲食與佔位等相關行為。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "web:240809_2",
@@ -218,9 +251,9 @@
    "title": "大会/イベントへの参加に関しまして",
    "url": "https://beyblade.takaratomy.co.jp/beyblade-x/news/news240809_2.html",
    "cat": "大會",
-   "first": "2026-12-12T14:58Z",
    "zh": "關於大會／活動報名參加事宜",
-   "summary": "說明參加大會與活動的相關報名規定。"
+   "summary": "說明參加大會與活動的相關報名規定。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "web:240725_1",
@@ -229,9 +262,9 @@
    "title": "BEYBLADE X 模倣品に関する重要なお知らせ",
    "url": "https://beyblade.takaratomy.co.jp/beyblade-x/news/news240725_1.html",
    "cat": "其他",
-   "first": "2026-12-12T14:58Z",
    "zh": "BEYBLADE X 仿冒品重要公告",
-   "summary": "提醒消費者留意市面上的 BEYBLADE X 仿冒品。"
+   "summary": "提醒消費者留意市面上的 BEYBLADE X 仿冒品。",
+   "first": "2026-12-12T14:58Z"
   },
   {
    "id": "web:240725_2",
@@ -240,9 +273,9 @@
    "title": "回転方向の異なるランチャーとベイブレードの組み合わせでのシュートに関して",
    "url": "https://beyblade.takaratomy.co.jp/beyblade-x/news/news240725_2.html",
    "cat": "其他",
-   "first": "2026-12-12T14:58Z",
    "zh": "關於旋轉方向不同的發射器與陀螺組合之發射說明",
-   "summary": "說明發射器與陀螺旋轉方向不同時的發射注意事項。"
+   "summary": "說明發射器與陀螺旋轉方向不同時的發射注意事項。",
+   "first": "2026-12-12T14:58Z"
   }
  ]
 }
