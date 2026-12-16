@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated": "2026-12-14T03:50:30Z",
+ "updated": "2026-12-16T17:21:42Z",
  "items": [
+  {
+   "id": "yt:9p4lpr7Vq_s",
+   "date": "2026-12-16",
+   "source": "YouTube",
+   "title": "【BEYBLADE X】「ブレードが引っ込まない！？」／from: #beybladex 第144話",
+   "url": "https://www.youtube.com/watch?v=9p4lpr7Vq_s",
+   "cat": "動畫",
+   "first": "2026-12-16T17:21Z",
+   "zh": "【BEYBLADE X】「刀刃收不回去了！？」／來自 #beybladex 第144話",
+   "summary": "第144話，陀螺刀刃無法收回的狀況。"
+  },
   {
    "id": "yt:D4FPoULmhvY",
    "date": "2026-12-13",
@@ -9,9 +20,9 @@
    "title": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 in BANGKOK Day1 レギュラークラス",
    "url": "https://www.youtube.com/watch?v=D4FPoULmhvY",
    "cat": "大會",
-   "first": "2026-12-14T03:50Z",
    "zh": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 曼谷站 Day1 一般組",
-   "summary": "2026 GP 總決賽曼谷站第一天的一般組賽事。"
+   "summary": "2026 GP 總決賽曼谷站第一天的一般組賽事。",
+   "first": "2026-12-14T03:50Z"
   },
   {
    "id": "yt:W0-B2mSLeK8",
@@ -20,9 +31,9 @@
    "title": "【BEYBLADE X】BEYBLADE X WORLD CHAMPIONSHIP 2027 開催決定＆開催地発表",
    "url": "https://www.youtube.com/watch?v=W0-B2mSLeK8",
    "cat": "大會",
-   "first": "2026-12-14T03:50Z",
    "zh": "【BEYBLADE X】BEYBLADE X 世界錦標賽 2027 確定舉辦＆公布主辦地點",
-   "summary": "宣布 2027 年世界錦標賽正式舉辦並公開主辦地點。"
+   "summary": "宣布 2027 年世界錦標賽正式舉辦並公開主辦地點。",
+   "first": "2026-12-14T03:50Z"
   },
   {
    "id": "yt:VB8neELuS6k",
@@ -31,9 +42,9 @@
    "title": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 in BANGKOK Day1 オープンクラス",
    "url": "https://www.youtube.com/watch?v=VB8neELuS6k",
    "cat": "大會",
-   "first": "2026-12-14T03:50Z",
    "zh": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 曼谷站 Day1 公開組",
-   "summary": "2026 GP 總決賽曼谷站第一天的公開組賽事。"
+   "summary": "2026 GP 總決賽曼谷站第一天的公開組賽事。",
+   "first": "2026-12-14T03:50Z"
   },
   {
    "id": "yt:XDsTl-qVT3s",
