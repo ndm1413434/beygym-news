@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated": "2026-12-16T17:21:42Z",
+ "updated": "2026-12-17T13:19:43Z",
  "items": [
+  {
+   "id": "yt:N4atCm49FQo",
+   "date": "2026-12-17",
+   "source": "YouTube",
+   "title": "【次回予告】第145話「ベイを愛するもの」／12月18日(金) 夜7時〜配信開始！",
+   "url": "https://www.youtube.com/watch?v=N4atCm49FQo",
+   "cat": "動畫",
+   "first": "2026-12-17T13:19Z",
+   "zh": "【下集預告】第145話「熱愛陀螺之人」／12月18日（週五）晚上7點開始串流！",
+   "summary": "預告第145話，12月18日晚上7點線上開播。"
+  },
   {
    "id": "yt:9p4lpr7Vq_s",
    "date": "2026-12-16",
@@ -9,9 +20,9 @@
    "title": "【BEYBLADE X】「ブレードが引っ込まない！？」／from: #beybladex 第144話",
    "url": "https://www.youtube.com/watch?v=9p4lpr7Vq_s",
    "cat": "動畫",
-   "first": "2026-12-16T17:21Z",
    "zh": "【BEYBLADE X】「刀刃收不回去了！？」／來自 #beybladex 第144話",
-   "summary": "第144話，陀螺刀刃無法收回的狀況。"
+   "summary": "第144話，陀螺刀刃無法收回的狀況。",
+   "first": "2026-12-16T17:21Z"
   },
   {
    "id": "yt:D4FPoULmhvY",
