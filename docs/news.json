@@ -1,7 +1,29 @@
 {
  "version": 1,
- "updated": "2026-12-18T12:56:36Z",
+ "updated": "2026-12-19T12:24:59Z",
  "items": [
+  {
+   "id": "yt:7KvrsZl33kQ",
+   "date": "2026-12-19",
+   "source": "YouTube",
+   "title": "【ベイブレード開発者レビュー】 ランダムブースターVol.12",
+   "url": "https://www.youtube.com/watch?v=7KvrsZl33kQ",
+   "cat": "新品",
+   "first": "2026-12-19T12:24Z",
+   "zh": "【戰鬥陀螺開發者評測】隨機補充包 Vol.12",
+   "summary": "開發者解析隨機補充包第12彈的內容與設計。"
+  },
+  {
+   "id": "yt:xaqtHMS6Bik",
+   "date": "2026-12-19",
+   "source": "YouTube",
+   "title": "【BEYBLADE X】30秒でわかる！ホルスシャッター3-85MO",
+   "url": "https://www.youtube.com/watch?v=xaqtHMS6Bik",
+   "cat": "影片",
+   "first": "2026-12-19T12:24Z",
+   "zh": "【BEYBLADE X】30秒看懂！Horus Shutter 3-85MO",
+   "summary": "30秒快速掌握 Horus Shutter 3-85MO 的重點特色。"
+  },
   {
    "id": "yt:8s5NS0QC9Gk",
    "date": "2026-12-18",
@@ -9,9 +31,9 @@
    "title": "【第145話】 ベイを愛するもの 【BEYBLADE X】 ベイキングダム編",
    "url": "https://www.youtube.com/watch?v=8s5NS0QC9Gk",
    "cat": "動畫",
-   "first": "2026-12-18T12:56Z",
    "zh": "【第145話】熱愛陀螺的人【BEYBLADE X】陀螺王國篇",
-   "summary": "第145話，陀螺愛好者的故事，王國篇劇情。"
+   "summary": "第145話，陀螺愛好者的故事，王國篇劇情。",
+   "first": "2026-12-18T12:56Z"
   },
   {
    "id": "yt:qSNRMUH2sEk",
@@ -20,9 +42,9 @@
    "title": "【クリスマスデート】ベイブレードで豹変する彼女【BEYBLADE X】",
    "url": "https://www.youtube.com/watch?v=qSNRMUH2sEk",
    "cat": "影片",
-   "first": "2026-12-18T12:56Z",
    "zh": "【聖誕約會】玩陀螺時判若兩人的女友【BEYBLADE X】",
-   "summary": "聖誕節約會時，女友玩起陀螺態度大轉變。"
+   "summary": "聖誕節約會時，女友玩起陀螺態度大轉變。",
+   "first": "2026-12-18T12:56Z"
   },
   {
    "id": "yt:3UaqYSBnFbA",
