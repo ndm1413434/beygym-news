@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated": "2026-12-19T12:24:59Z",
+ "updated": "2026-12-20T12:31:10Z",
  "items": [
+  {
+   "id": "yt:PRSyeXq71NE",
+   "date": "2026-12-20",
+   "source": "YouTube",
+   "title": "【最新ベイ】ディフェンスタイプの大革命！新ギミック搭載バニッシュルシファーがアタック四天王相手に能力解放【BEYBLADE X】",
+   "url": "https://www.youtube.com/watch?v=PRSyeXq71NE",
+   "cat": "影片",
+   "first": "2026-12-20T12:31Z",
+   "zh": "【最新陀螺】防禦型的大革命！搭載新機關的 Vanish Lucifer 挑戰攻擊四天王，能力全面解放【BEYBLADE X】",
+   "summary": "新機關防禦陀螺Vanish Lucifer挑戰攻擊四天王"
+  },
   {
    "id": "yt:7KvrsZl33kQ",
    "date": "2026-12-19",
@@ -9,9 +20,9 @@
    "title": "【ベイブレード開発者レビュー】 ランダムブースターVol.12",
    "url": "https://www.youtube.com/watch?v=7KvrsZl33kQ",
    "cat": "新品",
-   "first": "2026-12-19T12:24Z",
    "zh": "【戰鬥陀螺開發者評測】隨機補充包 Vol.12",
-   "summary": "開發者解析隨機補充包第12彈的內容與設計。"
+   "summary": "開發者解析隨機補充包第12彈的內容與設計。",
+   "first": "2026-12-19T12:24Z"
   },
   {
    "id": "yt:xaqtHMS6Bik",
@@ -20,9 +31,9 @@
    "title": "【BEYBLADE X】30秒でわかる！ホルスシャッター3-85MO",
    "url": "https://www.youtube.com/watch?v=xaqtHMS6Bik",
    "cat": "影片",
-   "first": "2026-12-19T12:24Z",
    "zh": "【BEYBLADE X】30秒看懂！Horus Shutter 3-85MO",
-   "summary": "30秒快速掌握 Horus Shutter 3-85MO 的重點特色。"
+   "summary": "30秒快速掌握 Horus Shutter 3-85MO 的重點特色。",
+   "first": "2026-12-19T12:24Z"
   },
   {
    "id": "yt:8s5NS0QC9Gk",
