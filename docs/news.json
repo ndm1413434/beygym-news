@@ -1,7 +1,29 @@
 {
  "version": 1,
- "updated": "2026-12-20T12:31:10Z",
+ "updated": "2026-12-21T15:39:29Z",
  "items": [
+  {
+   "id": "yt:2coH4SGgi8k",
+   "date": "2026-12-21",
+   "source": "YouTube",
+   "title": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 in BANGKOK Day2 オープンクラス",
+   "url": "https://www.youtube.com/watch?v=2coH4SGgi8k",
+   "cat": "大會",
+   "first": "2026-12-21T15:39Z",
+   "zh": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 曼谷站 第二天 公開級",
+   "summary": "2026 GP FINAL 曼谷站第二天的公開級比賽紀錄。"
+  },
+  {
+   "id": "yt:DBog9Lk2-Qw",
+   "date": "2026-12-21",
+   "source": "YouTube",
+   "title": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 in BANGKOK Day2 レギュラークラス",
+   "url": "https://www.youtube.com/watch?v=DBog9Lk2-Qw",
+   "cat": "大會",
+   "first": "2026-12-21T15:39Z",
+   "zh": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 曼谷站 第二天 常規級",
+   "summary": "2026 GP FINAL 曼谷站第二天的常規級比賽紀錄。"
+  },
   {
    "id": "yt:PRSyeXq71NE",
    "date": "2026-12-20",
@@ -9,9 +31,9 @@
    "title": "【最新ベイ】ディフェンスタイプの大革命！新ギミック搭載バニッシュルシファーがアタック四天王相手に能力解放【BEYBLADE X】",
    "url": "https://www.youtube.com/watch?v=PRSyeXq71NE",
    "cat": "影片",
-   "first": "2026-12-20T12:31Z",
    "zh": "【最新陀螺】防禦型的大革命！搭載新機關的 Vanish Lucifer 挑戰攻擊四天王，能力全面解放【BEYBLADE X】",
-   "summary": "新機關防禦陀螺Vanish Lucifer挑戰攻擊四天王"
+   "summary": "新機關防禦陀螺Vanish Lucifer挑戰攻擊四天王",
+   "first": "2026-12-20T12:31Z"
   },
   {
    "id": "yt:7KvrsZl33kQ",
