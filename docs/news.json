@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated": "2026-12-21T15:39:29Z",
+ "updated": "2026-12-23T13:57:49Z",
  "items": [
+  {
+   "id": "yt:dT221E_7_7c",
+   "date": "2026-12-23",
+   "source": "YouTube",
+   "title": "【BEYBLADE X】「オレの新しい相棒！ヘルズサイズV2・・・！」／from: #beybladex 第145話",
+   "url": "https://www.youtube.com/watch?v=dT221E_7_7c",
+   "cat": "動畫",
+   "first": "2026-12-23T13:57Z",
+   "zh": "「我的新搭檔！Hells Size V2……！」／來自 #beybladex 第145話",
+   "summary": "主角展示新陀螺 Hells Size V2，稱之為新搭檔。"
+  },
   {
    "id": "yt:2coH4SGgi8k",
    "date": "2026-12-21",
@@ -9,9 +20,9 @@
    "title": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 in BANGKOK Day2 オープンクラス",
    "url": "https://www.youtube.com/watch?v=2coH4SGgi8k",
    "cat": "大會",
-   "first": "2026-12-21T15:39Z",
    "zh": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 曼谷站 第二天 公開級",
-   "summary": "2026 GP FINAL 曼谷站第二天的公開級比賽紀錄。"
+   "summary": "2026 GP FINAL 曼谷站第二天的公開級比賽紀錄。",
+   "first": "2026-12-21T15:39Z"
   },
   {
    "id": "yt:DBog9Lk2-Qw",
@@ -20,9 +31,9 @@
    "title": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 in BANGKOK Day2 レギュラークラス",
    "url": "https://www.youtube.com/watch?v=DBog9Lk2-Qw",
    "cat": "大會",
-   "first": "2026-12-21T15:39Z",
    "zh": "【BEYBLADE X】BEYBLADE X GP FINAL 2026 曼谷站 第二天 常規級",
-   "summary": "2026 GP FINAL 曼谷站第二天的常規級比賽紀錄。"
+   "summary": "2026 GP FINAL 曼谷站第二天的常規級比賽紀錄。",
+   "first": "2026-12-21T15:39Z"
   },
   {
    "id": "yt:PRSyeXq71NE",
