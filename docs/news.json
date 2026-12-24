@@ -1,7 +1,29 @@
 {
  "version": 1,
- "updated": "2026-12-23T13:57:49Z",
+ "updated": "2026-12-24T18:51:53Z",
  "items": [
+  {
+   "id": "yt:iopoggKLZGM",
+   "date": "2026-12-24",
+   "source": "YouTube",
+   "title": "【次回予告】第146話「そして宴がはじまる」／12月25日(金) 夜7時〜配信開始！",
+   "url": "https://www.youtube.com/watch?v=iopoggKLZGM",
+   "cat": "動畫",
+   "first": "2026-12-24T18:51Z",
+   "zh": "【下集預告】第146話「盛宴就此展開」／12月25日（五）晚上7點起線上串流！",
+   "summary": "預告下一集第146話，12月25日晚上7點起於線上平台播出。"
+  },
+  {
+   "id": "yt:UxP6Kjda7w8",
+   "date": "2026-12-24",
+   "source": "YouTube",
+   "title": "【BEYBLADE X】ブランドムービー「お正月も当たってハジけろ」",
+   "url": "https://www.youtube.com/watch?v=UxP6Kjda7w8",
+   "cat": "影片",
+   "first": "2026-12-24T18:51Z",
+   "zh": "【BEYBLADE X】品牌影片「新年也要中獎，盡情爆發！」",
+   "summary": "新年主題品牌影片，以中獎與爆發的活力迎接正月。"
+  },
   {
    "id": "yt:dT221E_7_7c",
    "date": "2026-12-23",
@@ -9,9 +31,9 @@
    "title": "【BEYBLADE X】「オレの新しい相棒！ヘルズサイズV2・・・！」／from: #beybladex 第145話",
    "url": "https://www.youtube.com/watch?v=dT221E_7_7c",
    "cat": "動畫",
-   "first": "2026-12-23T13:57Z",
    "zh": "「我的新搭檔！Hells Size V2……！」／來自 #beybladex 第145話",
-   "summary": "主角展示新陀螺 Hells Size V2，稱之為新搭檔。"
+   "summary": "主角展示新陀螺 Hells Size V2，稱之為新搭檔。",
+   "first": "2026-12-23T13:57Z"
   },
   {
    "id": "yt:2coH4SGgi8k",
