@@ -1,7 +1,40 @@
 {
  "version": 1,
- "updated": "2026-12-24T18:51:53Z",
+ "updated": "2026-12-25T18:46:51Z",
  "items": [
+  {
+   "id": "yt:FAyXGTLSc2Q",
+   "date": "2026-12-25",
+   "source": "YouTube",
+   "title": "アニメ『BEYBLADE X スピンクラウンウォー編』ベイチューブにて2027年4月2日(金)夜7時より配信開始！",
+   "url": "https://www.youtube.com/watch?v=FAyXGTLSc2Q",
+   "cat": "動畫",
+   "first": "2026-12-25T18:46Z",
+   "zh": "動畫《BEYBLADE X 旋轉王冠戰篇》將於 2027 年 4 月 2 日（五）晚上 7 點在 BeyTube 開始播出！",
+   "summary": "動畫將於 BeyTube 首播，時間為 2027 年 4 月 2 日晚上 7 點。"
+  },
+  {
+   "id": "yt:DyKTO7bJh78",
+   "date": "2026-12-25",
+   "source": "YouTube",
+   "title": "【第146話】 そして宴がはじまる 【BEYBLADE X】 ベイキングダム編",
+   "url": "https://www.youtube.com/watch?v=DyKTO7bJh78",
+   "cat": "動畫",
+   "first": "2026-12-25T18:46Z",
+   "zh": "【第146話】然後，盛宴開始【BEYBLADE X】Beyking Kingdom 篇",
+   "summary": "Beyking Kingdom 篇第 146 話，盛大的宴會即將展開。"
+  },
+  {
+   "id": "yt:O1g9xZr6K3c",
+   "date": "2026-12-25",
+   "source": "YouTube",
+   "title": "【 #爆転シュートベイブレード 】「ベイブレードは友達と同じなんだ！！」",
+   "url": "https://www.youtube.com/watch?v=O1g9xZr6K3c",
+   "cat": "影片",
+   "first": "2026-12-25T18:46Z",
+   "zh": "【#爆轉射擊陀螺】「戰鬥陀螺和朋友是一樣的！！」",
+   "summary": "主角強調戰鬥陀螺與朋友同樣珍貴的宣言。"
+  },
   {
    "id": "yt:iopoggKLZGM",
    "date": "2026-12-24",
@@ -9,9 +42,9 @@
    "title": "【次回予告】第146話「そして宴がはじまる」／12月25日(金) 夜7時〜配信開始！",
    "url": "https://www.youtube.com/watch?v=iopoggKLZGM",
    "cat": "動畫",
-   "first": "2026-12-24T18:51Z",
    "zh": "【下集預告】第146話「盛宴就此展開」／12月25日（五）晚上7點起線上串流！",
-   "summary": "預告下一集第146話，12月25日晚上7點起於線上平台播出。"
+   "summary": "預告下一集第146話，12月25日晚上7點起於線上平台播出。",
+   "first": "2026-12-24T18:51Z"
   },
   {
    "id": "yt:UxP6Kjda7w8",
@@ -20,9 +53,9 @@
    "title": "【BEYBLADE X】ブランドムービー「お正月も当たってハジけろ」",
    "url": "https://www.youtube.com/watch?v=UxP6Kjda7w8",
    "cat": "影片",
-   "first": "2026-12-24T18:51Z",
    "zh": "【BEYBLADE X】品牌影片「新年也要中獎，盡情爆發！」",
-   "summary": "新年主題品牌影片，以中獎與爆發的活力迎接正月。"
+   "summary": "新年主題品牌影片，以中獎與爆發的活力迎接正月。",
+   "first": "2026-12-24T18:51Z"
   },
   {
    "id": "yt:dT221E_7_7c",
